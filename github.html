@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marjona Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+<h2 class="logo">Marjona.dev</h2>
+
+<ul class="menu">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<button id="themeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+</nav>
+</header>
+
+<section id="home" class="hero">
+<div class="hero-text">
+<h1>Salom 👋</h1>
+<h2>Men Marjona</h2>
+<p>Frontend Developer</p>
+<a href="#projects" class="btn">Loyihalarim</a>
+</div>
+
+<div class="hero-img">
+<img src="https://picsum.photos/450" alt="">
+</div>
+</section>
+
+<section id="about">
+<h2>Men haqimda</h2>
+<p>
+HTML, CSS va JavaScript yordamida zamonaviy
+veb-saytlar yarataman.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-brands fa-html5"></i>
+<h3>HTML5</h3>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-css3"></i>
+<h3>CSS3</h3>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-js"></i>
+<h3>JavaScript</h3>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-github"></i>
+<h3>GitHub</h3>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project-box">
+
+<div class="project">
+<h3>Weather App</h3>
+<p>API orqali ob-havo dasturi.</p>
+</div>
+
+<div class="project">
+<h3>Calculator</h3>
+<p>JavaScript kalkulyatori.</p>
+</div>
+
+<div class="project">
+<h3>Music Player</h3>
+<p>Zamonaviy musiqa pleyeri.</p>
+</div>
+
+<div class="project">
+<h3>Online Shop</h3>
+<p>Internet do'kon.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Bog'lanish</h2>
+
+<input type="text" placeholder="Ismingiz">
+<input type="email" placeholder="Email">
+<textarea placeholder="Xabar"></textarea>
+
+<button onclick="sendMessage()">Yuborish</button>
+
+</section>
+
+<footer>
+<p>© 2026 Marjona Portfolio</p>
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
